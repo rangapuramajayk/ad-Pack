@@ -1,0 +1,13 @@
+{
+  "name": "smart-ad-budget-optimizer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Smart Advertisement Budget Optimizer using 0/1 Knapsack DP (Java + Node/Express + MongoDB + React + Tailwind)",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "compile:java": "javac \"java-engine/KnapsackOptimizer.java\""
+  }
+}

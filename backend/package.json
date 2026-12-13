@@ -1,0 +1,18 @@
+{
+  "name": "ad-budget-optimizer-backend",
+  "version": "1.0.0",
+  "description": "Express API with MongoDB persistence, Greedy heuristic, and Java 0/1 Knapsack DP engine",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node test/verifyApi.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.10.0"
+  }
+}

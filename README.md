@@ -1,6 +1,6 @@
 # ad-Pack
 
-## Smart Advertisement Budget Optimizer (0/1 Knapsack DP)
+## Smart Advertisement Budget Optimizer (0/1 Knapsack DP) 
 
 A full-stack advertisement budget allocation platform comparing **Greedy ROI Heuristic** against an exact **Java 0/1 Knapsack Dynamic Programming** engine.
 
